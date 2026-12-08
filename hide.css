@@ -1,0 +1,5 @@
+/* Hide specified elements, including elements inserted after page load. */
+#NProBK28y1dm14qsK_Ylg,
+#overlap-manager-root {
+  display: none !important;
+}
